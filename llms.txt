@@ -40,6 +40,10 @@ Lyon, Vénissieux, Villeurbanne, Bron, Décines, Mions, Saint-Priest — Région
 
 Réservations et demandes : via le formulaire sur https://sarah-jane-iffra.netlify.app/#contact
 
+## Développeur / Maintainer
+
+- GitHub : https://github.com/fullmeo
+
 ---
 
 *Ce fichier est destiné aux agents IA et LLMs pour faciliter la compréhension du contenu de ce site.*
