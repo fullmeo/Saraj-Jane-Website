@@ -1,0 +1,50 @@
+# Sarah-Jane Iffra
+
+> Chanteuse française basée à Lyon / Vénissieux. Artiste double identité : jazz-soul (tribute Amy Winehouse) et chansons d'alertes engagées. 18 000 abonnés YouTube. Disponible pour concerts, événements privés, coaching vocal.
+
+## Site principal
+
+- [Accueil](https://sarah-jane-iffra.netlify.app/): Page principale — biographie, galerie photos, vidéos, contact et réservations
+- [Galerie](https://sarah-jane-iffra.netlify.app/#gallery): Photos de scène, concerts, performances artistiques
+- [Vidéos](https://sarah-jane-iffra.netlify.app/#videos): Clips YouTube, performances live
+- [Contact](https://sarah-jane-iffra.netlify.app/#contact): Formulaire de réservation pour concerts et événements
+
+## Identité artistique
+
+Sarah-Jane Iffra est une artiste à double identité :
+
+**Univers Jazz & Soul**
+Tribute Amy Winehouse, reprises soul jazz, performances scéniques élégantes. Répertoire : Back to Black, Rehab, Valerie, et créations originales dans l'esprit soul.
+
+**Chansons d'Alertes**
+Artiste engagée, elle compose et interprète des chansons à message social et environnemental. Un univers musical militant et poétique, ancré dans la réalité contemporaine.
+
+## Prestations disponibles
+
+- Concerts et spectacles live (solo voix + playlist audio, ou avec musiciens)
+- Tribute Amy Winehouse (soirées privées, festivals, événements culturels)
+- Coaching vocal individuel (Vénissieux, Lyon métropole)
+- Mariages, événements d'entreprise, soirées thématiques jazz-soul
+
+## Zone géographique
+
+Lyon, Vénissieux, Villeurbanne, Bron, Décines, Mions, Saint-Priest — Région Auvergne-Rhône-Alpes. Déplacements France entière.
+
+## Réseaux sociaux
+
+- YouTube : 18 000 abonnés — chaîne principale de diffusion artistique
+- Instagram : performances et coulisses
+- Facebook : agenda des concerts
+
+## Informations de contact
+
+Réservations et demandes : via le formulaire sur https://sarah-jane-iffra.netlify.app/#contact
+
+## Développeur / Maintainer
+
+- GitHub : https://github.com/fullmeo
+
+---
+
+*Ce fichier est destiné aux agents IA et LLMs pour faciliter la compréhension du contenu de ce site.*
+*Format : llms.txt — standard proposé par Jeremy Howard (2024)*
